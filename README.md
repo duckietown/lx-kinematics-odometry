@@ -74,15 +74,15 @@ It can be useful to test your code in a simulated environment before trying it o
 In order to test your code in the Duckiematrix you will need a virtual robot. You can create one with the command:
 
 ```
-dts duckiebot virtual create [VIRTUAL_ROBOT_NAME]
+dts duckiebot virtual create ROBOT_NAME
 ```
 
-where `[VIRTUAL_ROBOT_NAME]` can be anything you like (but remember it for later).
+where `ROBOT_NAME` can be anything you like (but remember it for later).
 
 Then you can start your virtual robot with the command:
 
 ```
-dts duckiebot virtual start [VIRTUAL_ROBOT_NAME]
+dts duckiebot virtual start ROBOT_NAME
 ```
 
 You should see it with a status `Booting` and finally `Ready` if you look at `dts fleet discover`: 
