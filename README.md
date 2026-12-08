@@ -126,7 +126,6 @@ the ROS 2 stack has to be started explicitly (this is needed once per boot, for 
 
 ```
 dts stack up -H [ROBOT_NAME] ros2/duckiebot
-dts stack up -H [ROBOT_NAME] ros2-core/default
 ```
 
 where `[ROBOT_NAME]` is the name of your real or virtual robot.
