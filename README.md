@@ -32,7 +32,7 @@ Update your exercise definition and instructions,
 
 - 💻 Make sure all the Docker images on your computer are up to date: `dts desktop update`
 
-- 🚙 Make sure all the Docker images on your Duckiebot are up to date: `dts duckiebot update ROBOTNAME` (where `ROBOTNAME` is the name of your (real or virtual - more on this later) Duckiebot chosen during the initialization procedure.)
+- 🚙 Make sure all the Docker images on your Duckiebot are up to date: `dts duckiebot update ROBOT_NAME` (where `ROBOT_NAME` is the name of your (real or virtual - more on this later) Duckiebot chosen during the initialization procedure.)
 
 
 
